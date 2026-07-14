@@ -1,16 +1,18 @@
 # Hi, I'm Sphamandla Mgobhozi 👋🛡️
 
-**Aspiring SOC Analyst** | Durban, South Africa 🇿🇦  
+**SOC Analyst | Microsoft Security Operations Certified**
+Durban, South Africa 🇿🇦
 Building a cybersecurity career through certifications, hands-on labs, and real-world portfolio projects — no degree required.
 
 ---
 
 ## 🎯 Current Focus
 
-- 📚 Studying for **SC-200** (Microsoft Security Operations Analyst)
-- 🔬 Building hands-on projects across **Microsoft Sentinel**, **KQL**, and **Active Directory**
-- 🏗️ Developing a **SOC portfolio** targeting MSSP and enterprise blue team roles
-- 📍 Open to **SOC Analyst** opportunities across South Africa (Cape Town preferred) and remote
+- ✅ **SC-200: Microsoft Security Operations Analyst** — completed
+- 📚 Studying for **SC-500** (Security Operations Analyst — Advanced)
+- 🔬 Building hands-on projects across **Microsoft Sentinel**, **KQL**, and **Defender XDR**
+- 🏗️ Growing a **SOC portfolio** targeting MSSP and enterprise blue team roles
+- 📍 Open to **SOC Analyst / Cybersecurity Analyst** opportunities across South Africa (Cape Town preferred) and remote
 
 ---
 
@@ -39,32 +41,31 @@ Building a cybersecurity career through certifications, hands-on labs, and real-
 
 ## 📜 Certifications
 
-| Certification | Issuer | Status |
-|---|---|---|
-| SC-900: Security, Compliance & Identity Fundamentals | Microsoft | ✅ Completed |
-| AZ-900: Azure Fundamentals | Microsoft | ✅ Completed |
-| Google Cybersecurity Professional Certificate | Google | ✅ Completed |
-| Google IT Support Professional Certificate | Google | ✅ Completed |
-| SC-200: Security Operations Analyst | Microsoft | 🔄 In Progress |
+| Certification                                          | Issuer    | Status        |
+| ------------------------------------------------------- | --------- | ------------- |
+| SC-200: Security Operations Analyst                     | Microsoft | ✅ Completed (2026) |
+| SC-900: Security, Compliance & Identity Fundamentals     | Microsoft | ✅ Completed (2026) |
+| AZ-900: Azure Fundamentals                               | Microsoft | ✅ Completed (2026) |
+| Google Cybersecurity Professional Certificate            | Google    | ✅ Completed (2024) |
+| Google IT Support Professional Certificate                | Google    | ✅ Completed (2024) |
+| SC-500: Security Operations Analyst — Advanced           | Microsoft | 🔄 In Progress |
 
 ---
 
 ## 🗂️ Portfolio Projects
 
-| Project | Description | Tools |
-|---|---|---|
-| [🎣 Employment Phishing SOC Case Study](https://github.com/Mgobhozi001/Employment-Phishing-SOC-Case-Study) | Real-world spearphishing analysis with email header forensics, MITRE ATT&CK mapping, IOCs, and detection rules | KQL, Splunk, MITRE ATT&CK |
-| 🔍 Phishing Email Analyser | Python tool extracting IOCs from suspicious emails via VirusTotal API | Python, VirusTotal API |
-| 📊 KQL Query Library | Detection rules for common attack patterns in Microsoft Sentinel | KQL, Microsoft Sentinel |
-| 🖥️ Active Directory Home Lab | Virtualised enterprise environment with simulated attacks and log analysis | VirtualBox, Windows Server |
-| 📋 Incident Response Playbook Library | SOC playbooks for phishing, ransomware, brute force, and data exfiltration | NIST IR Framework |
+| Project                                                                                                   | Description                                                                                                    | Tools                      |
+| --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| [🎣 Employment Phishing SOC Case Study](https://github.com/Mgobhozi001/Spearphishing-via-Job-Portal-Scraping-Employment-Lure-with-Identity-Harvesting-and-Document-Fraud-I) | Real-world spearphishing analysis with email header forensics, MITRE ATT&CK mapping across 10 techniques and 6 tactics, IOCs, and custom SIEM detection rules | KQL, Microsoft Sentinel, MITRE ATT&CK |
+| 📊 Sentinel KQL Query Library                                                                              | Detection rules for common attack patterns in Microsoft Sentinel *(in development)*                            | KQL, Microsoft Sentinel    |
+| 🛡️ AI-Assisted Honeypot Intelligence System                                                               | Cowrie SSH honeypot on Azure VM with Python log pipeline, GeoIP enrichment, AI-driven MITRE ATT&CK classification, and Flask dashboard *(planned)* | Python, Azure, Flask, SQLite |
 
 ---
 
 ## 🌱 Learning Path
 
 ```
-Google Cert → AZ-900 ✅ → SC-900 ✅ → SC-200 🔄 → AZ-500 → CySA+ → ...
+Google Certs ✅ → AZ-900 ✅ → SC-900 ✅ → SC-200 ✅ → SC-500 🔄 → AZ-104 → ...
 ```
 
 ---
@@ -76,5 +77,5 @@ Google Cert → AZ-900 ✅ → SC-900 ✅ → SC-200 🔄 → AZ-500 → CySA+ �
 
 ---
 
-> *"The best way to get into cybersecurity is to start before you feel ready."*  
+> *"The best way to get into cybersecurity is to start before you feel ready."*
 > — Building in public from Durban, South Africa 🇿🇦
