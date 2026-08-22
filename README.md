@@ -48,7 +48,7 @@ Building a cybersecurity career through certifications, hands-on labs, and real-
 | AZ-900: Azure Fundamentals                               | Microsoft | ✅ Completed (2026) |
 | Google Cybersecurity Professional Certificate            | Google    | ✅ Completed (2024) |
 | Google IT Support Professional Certificate                | Google    | ✅ Completed (2024) |
-| SC-500: Security Operations Analyst — Advanced           | Microsoft | 🔄 In Progress |
+| CompTIA Security+                                        | CompTIA | 🔄 In Progress |
 
 ---
 
@@ -65,7 +65,7 @@ Building a cybersecurity career through certifications, hands-on labs, and real-
 ## 🌱 Learning Path
 
 ```
-Google Certs ✅ → AZ-900 ✅ → SC-900 ✅ → SC-200 ✅ → SC-500 🔄 → AZ-104 → ...
+: Google Certs ✅ → AZ-900 ✅ → SC-900 ✅ → SC-200 ✅ → Security+ 🔄 → SC-500 → AZ-104 → ...
 ```
 
 ---
