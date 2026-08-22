@@ -9,7 +9,7 @@ Building a cybersecurity career through certifications, hands-on labs, and real-
 ## 🎯 Current Focus
 
 - ✅ **SC-200: Microsoft Security Operations Analyst** — completed
-- 📚 Studying for **SC-500** (Security Operations Analyst — Advanced)
+- 📚 Studying for **SEC+**
 - 🔬 Building hands-on projects across **Microsoft Sentinel**, **KQL**, and **Defender XDR**
 - 🏗️ Growing a **SOC portfolio** targeting MSSP and enterprise blue team roles
 - 📍 Open to **SOC Analyst / Cybersecurity Analyst** opportunities across South Africa (Cape Town preferred) and remote
